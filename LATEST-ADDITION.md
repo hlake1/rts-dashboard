@@ -1,26 +1,26 @@
-# Latest Addition: Tom Kelley 🇺🇸
+# Latest Addition: Ayao Komatsu 🇯🇵
 
-**Added:** 2026-12-09
+**Added:** 2026-12-10
 
-**Guest:** Tom Kelley, president of Kelley Automotive Group (family-owned dealer group, Fort Wayne, Indiana) and former owner of IRL team Kelley Racing
-**Country:** 🇺🇸 USA (Fort Wayne, Indiana; Apple Podcasts listing, June 2026)
+**Guest:** Ayao Komatsu, team principal of the Haas F1 Team (TGR Haas F1 Team)
+**Country:** 🇯🇵 Japanese national (Wikipedia). Current place of residence not confirmed.
 **Photo:** none found yet (gap)
 
 ## The Story
-- **Adversity:** GM's 2009 bankruptcy removed brands (Hummer, Pontiac, Saturn, Saab) and strained credit; Kelley said "GM pulled the ramp out" (Fort Wayne Business Weekly).
-- **Achievement:** Grew his father's 1952 dealership into a multi-brand group; owned Kelley Racing (IRL, 1998-2004, nine wins, per Wikipedia).
-- **Reinvention:** Rebuilt the group with investor Keith Busse (ex-Steel Dynamics CEO) as chairman, with Kelley running day-to-day.
-- **Authority now:** President of Kelley Automotive Group (June 2026 interview listing); 2023 TIME Dealer of the Year nominee for Indiana.
+- **Adversity:** Left Tokyo for the UK in the mid-1990s to chase an F1 career; took over Haas in January 2024 after founder Guenther Steiner left, following a 10th-place finish in 2023 (Wikipedia, Haas F1 Team).
+- **Achievement:** Rose from tyre engineer at BAR (2003) to Renault and Lotus race engineer, then Haas trackside engineering director (2016); Haas finished 7th in 2024 and 8th in 2025 with more points than the year before.
+- **Reinvention:** Engineer to team principal; first Japanese team principal in F1; Toyota partnership and title sponsorship from December 2025.
+- **Authority now:** Team principal through the biggest F1 rules change in decades (2026).
 
 ## Ranking notes
-- Booking difficulty 4. One long-form interview found in the last 12 months (Get IN. with Nate Spangle, ep. 307, 29 Jun 2026), so he is not on the podcast circuit.
-- Sources differ on Kelley Racing's end (Wikipedia: closed 2004; podcast summary mentions a sale). The entry uses Wikipedia.
-- Reinvention evidence is one regional trade article; worth confirming before outreach.
+- Booking difficulty 6. Several 2026 interviews (High Performance Podcast, The Fast and the Curious, F1 Life Stories), so moderately exposed.
+- Moved-to-UK year differs between sources (1994 vs 1995); the entry uses 1995 (Wikipedia).
+- Adversity evidence is the 2023 result and the leadership handover; no personal setback is sourced.
 
 ## Sources
-Apple Podcasts listing for Get IN. ep. 307 (29 Jun 2026); Fort Wayne Business Weekly, "Busses' backing was a boon to Kelley Automotive"; Wikipedia, Kelley Racing; WANE/WFFT 2023 TIME Dealer of the Year coverage (via search results).
+Wikipedia: Ayao Komatsu; Wikipedia: Haas F1 Team; Pitpass Q&A (Jan 2026); Yahoo Finance interview (Apr 2026); Racing News 365 and FIA Formula E pages (Jim Wright).
 
 ## Tomorrow's shortlist (leads, not yet verified)
-- Jim Wright (Fortescue Zero Formula E team principal, appointed Sept 2026; first TP role; country not yet confirmed).
+- Jim Wright (Fortescue Zero Formula E team principal; no sourced adversity or country yet).
 - Paul Harkin ("That Prize Guy"; check overlap with the Alex Beckett episode).
-- A UK independent dealer or tuner with a recent industry-consensus-breaking decision (to be sourced).
+- A UK independent dealer or tuner with a recent industry-consensus-breaking decision.
