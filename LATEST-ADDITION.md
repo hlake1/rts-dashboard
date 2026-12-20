@@ -1,27 +1,26 @@
-# Latest Addition: Ben Keating 🇺🇸
+# Latest Addition: James Vowles 🇬🇧
 
-**Added:** 2026-12-15
+**Added:** 2026-12-20
 
-**Guest:** Ben Keating, owner of Keating Auto Group (about 33 Texas dealerships) and professional endurance racer (TF Sport, FIA WEC LMGT3)
-**Country:** 🇺🇸 Texas (Wikipedia; Aggie Network; FIA WEC says he lives on a ranch, location not named)
-**Photo:** none yet (gap). A Wikimedia Commons candidate exists but could not be checked for HTTP 200 today.
+**Guest:** James Vowles, Williams F1 team principal since January 2023
+**Country:** 🇬🇧 Born in Felbridge, lives in Oxford (Wikipedia); Williams is based in Grove, England.
+**Photo:** Wikimedia Commons (James Vowles at Goodwood FOS), HTTP 200 image/png.
 
 ## The Story
-- **Adversity:** First six races ended in wrecks (2007 onward). In 2019 his Ford GT won the GTE Am class at Le Mans but was disqualified over fuel-tank capacity (Motorsport.com).
-- **Achievement:** Built Keating Auto Group from one dealership bought in 2002; back-to-back WEC LMGTE Am titles (2022, 2023); Le Mans class wins in 2022, 2023 and 2026.
-- **Reinvention:** Engineering graduate who took over the family trade, then began racing at 35.
-- **Authority now:** Won LMGT3 at Le Mans on 13-14 June 2026 from two laps down, while running the dealer group.
+- **Adversity:** Applied to all 11 F1 teams and received 11 rejection letters (GPblog, citing F1.com, Aug 2023). Honda withdrew from F1 in December 2008. In 2026 Williams fell to ninth of 11 teams with three rounds left (Sky Sports, 11 Nov 2026).
+- **Achievement:** Chief strategist at Brawn GP for its 2009 double title; Mercedes strategy director through eight consecutive constructors' titles; Williams fifth in 2025, its best since 2017.
+- **Reinvention:** Left Mercedes, saying he felt "too comfortable", to rebuild Williams.
+- **Authority now:** Active Williams team principal, publicly describing 2026 as a "blip" after the new regulations.
 
 ## Ranking notes
-- Booking difficulty 5. No 2026 long-form podcast found. Trade-press interviews only (CBT News May 2025, FIA WEC Feb 2026).
-- Sources disagree on win count: Wikipedia and race reports give three class wins (2022, 2023, 2026); the Aggie Network says four. The entry uses three, and describes 2019 as a disqualified class win.
-- Store count differs by source (31 to 33); the entry uses the most recent (Aggie Network, June 2026).
-- Social links not added: none could be confirmed as his.
+- Booking difficulty 7. Podcast saturation is HIGH: F1 Nation (Mar 2026), F1 Beyond The Grid (Oct 2026), The Fast and the Curious (Nov 2026), plus Williams' own series. The pitch should lean on the long personal story, not the season recap.
+- Social links not added: none could be confirmed as his own.
+- Sources disagree on early career detail (one site says chief race engineer); Wikipedia and GPblog were used.
 
 ## Sources
-Wikipedia: Ben Keating; Aggie Network (23 Jun 2026); FIA WEC (2 Feb 2026); Motorsport.com (19 Jun 2019); Crash.net, GM Authority, Corvette Blogger and Wikipedia on the 2026 Le Mans result; CBT News (6 May 2025); keatingauto.com.
+Wikipedia: James Vowles; Sky Sports (11 Nov 2026); GPblog (20 Aug 2023); Beyond the Grid and Fast and the Curious listings via web search.
 
 ## Tomorrow's shortlist (leads, not yet verified)
-- Jim Wright (Fortescue Zero Formula E team principal; no sourced adversity or country yet).
-- Peter Rawlinson (ex-Lucid CEO; check a 2026 source for his current role).
-- A UK independent classic dealer such as James Litton (Car Dealer Magazine piece was blocked today; re-check).
+- Jim Wright (Fortescue Zero team principal; no sourced adversity or location found, so rejected today).
+- Peter Rawlinson (ex-Lucid CEO; current role unclear after Feb 2025 exit).
+- A UK independent classic dealer such as James Litton (no 2026 interview found).
